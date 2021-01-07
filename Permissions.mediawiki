@@ -1,0 +1,10 @@
+Permissions:
+    Plugin Permissions:
+        battletraining.*:
+            battletraining.reload
+            battletraining.give.*:
+                battletraining.give.dummy
+                battletraining.give.target
+    Config default permissions:
+        battletraining.craft.dummy
+        battletraining.craft.frame
